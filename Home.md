@@ -1,6 +1,6 @@
 Welcome to the app-flutter-study wiki!
 
-****
+<br>
 
 ##1주차
 
