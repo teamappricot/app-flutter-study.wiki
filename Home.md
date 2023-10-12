@@ -2,7 +2,7 @@ Welcome to the app-flutter-study wiki!
 
 ----
 
-## 1주차
+### 1주차
 
 [프로젝트 구조](https://github.com/JetBrains/Exposed/wiki/Home)
 
