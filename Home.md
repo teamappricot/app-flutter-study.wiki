@@ -2,7 +2,7 @@ Welcome to the app-flutter-study wiki!
 
 ----
 
-##1주차
+## 1주차
 
 ----
 
