@@ -1,5 +1,7 @@
 Welcome to the app-flutter-study wiki!
 
+##1주차
+****
 [프로젝트 구조](https://github.com/JetBrains/Exposed/wiki/Home)
 
 [객체 지향](https://github.com/JetBrains/Exposed/wiki/Home)
