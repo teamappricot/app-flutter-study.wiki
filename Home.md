@@ -2,7 +2,7 @@ Welcome to the app-flutter-study wiki!
 
 ### Dart
 
-- [객체](https://github.com/teamappricot/app-flutter-study/wiki/%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5)
+- [객체](https://github.com/teamappricot/app-flutter-study/wiki/객체)
 
 - [비동기](https://github.com/teamappricot/app-flutter-study/wiki/%EB%B9%84%EB%8F%99%EA%B8%B0)
 
